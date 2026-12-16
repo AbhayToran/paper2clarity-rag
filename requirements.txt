@@ -1,0 +1,38 @@
+
+# ==========================================
+# Paper2Clarity - Phase 1
+# Python 3.13
+# ==========================================
+
+# 1. LangChain core framework
+langchain
+langchain-core
+langchain-community
+
+# 2. Research PDF parsing and LangChain integration
+docling
+langchain-docling
+
+# 3. Text chunking and splitting
+langchain-text-splitters
+
+# 4. Hugging Face hosted LLM inference
+langchain-huggingface
+huggingface-hub
+
+# 5. Local embedding models
+sentence-transformers
+
+# 6. Vector database and retrieval
+langchain-chroma
+chromadb
+
+# 7. Environment variables
+python-dotenv
+
+# 8. Evaluation and numerical processing
+numpy
+scikit-learn
+
+# 9. HTTP connectivity
+requests

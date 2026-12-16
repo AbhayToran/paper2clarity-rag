@@ -1,0 +1,89 @@
+
+# ==========================================
+# PAPER2CLARITY - GIT IGNORE
+# ==========================================
+
+# 1. Secrets and environment variables
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+secrets.toml
+*.pem
+*.key
+
+# 2. Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 3. Virtual environments
+venv/
+.venv/
+env/
+ENV/
+virtualenv/
+
+# 4. Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# 5. ChromaDB / vector database
+chroma_db/
+chroma/
+vector_store/
+chroma_data/
+
+# 6. Uploaded and private research documents
+data/uploads/
+data/raw/
+*.pdf
+*.docx
+*.doc
+
+# 7. Generated outputs and temporary files
+outputs/
+temp/
+tmp/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# 8. Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# 9. VS Code and IDE settings
+.vscode/
+.idea/
+
+# 10. Operating system files
+.DS_Store
+Thumbs.db
+
+# Additional local files
+*.egg-info/
+dist/
+build/
+.streamlit/
+
+# Local debugging and inspection artifacts
+docling_structure.json
+inspect_*.py
+test-gemini.py
+test-open.py
+test_email.py
+test.py
+
+# Phase 2 - evaluation work in progress
+evaluation/
+
+# Local database inspection utility
+check_db.py
